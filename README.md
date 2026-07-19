@@ -143,3 +143,9 @@ Check `http://localhost:11434` in a browser — it should say "Ollama is running
 ## Conclusion
 
 This project turns a large, scattered college website into something you can just talk to — grounded in real content, honest when it doesn't know something, and free to run with no cloud dependency. It's a small but complete demonstration of a real RAG pipeline: crawl, clean, chunk, embed, retrieve, generate.
+
+## Screenshots
+
+<img width="426" height="706" alt="Screenshot 2026-07-01 032924" src="https://github.com/user-attachments/assets/aac1cc55-0a3f-4cdf-a2ef-440e2649fda5" />
+
+
