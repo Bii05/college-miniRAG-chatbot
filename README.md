@@ -146,6 +146,15 @@ This project turns a large, scattered college website into something you can jus
 
 ## Screenshots
 
-<img width="426" height="706" alt="Screenshot 2026-07-01 032924" src="https://github.com/user-attachments/assets/aac1cc55-0a3f-4cdf-a2ef-440e2649fda5" />
+<img width="1917" height="870" alt="Screenshot 2026-07-01 032758" src="https://github.com/user-attachments/assets/06aa9953-2a3e-429f-8396-5603c26d3fe2" />
+<img width="426" height="706" alt="Screenshot 2026-07-01 032924" src="https://github.com/user-attachments/assets/d051baff-6c98-4a90-9890-6893cfbe1520" />
+<img width="510" height="802" alt="Screenshot 2026-07-01 032956" src="https://github.com/user-attachments/assets/85a157cb-0668-486b-b240-ee1f8b32706f" />
+<img width="536" height="807" alt="Screenshot 2026-07-01 032738" src="https://github.com/user-attachments/assets/01ef1dd3-6394-4ef7-9153-2ef3c8466ff4" />
+<img width="511" height="795" alt="Screenshot 2026-07-01 032621" src="https://github.com/user-attachments/assets/892c7631-feb7-49a8-93e5-1225cdeec263" />
+<img width="535" height="802" alt="Screenshot 2026-07-01 032446" src="https://github.com/user-attachments/assets/e2f7e047-3f85-424d-8be9-c21d198c31d9" />
+<img width="540" height="807" alt="Screenshot 2026-07-01 032251" src="https://github.com/user-attachments/assets/1c8e47a2-4fa9-4bb7-86dd-e54e5ae2ae13" />
+<img width="540" height="795" alt="Screenshot 2026-07-01 032131" src="https://github.com/user-attachments/assets/f00c2f4a-97c8-4ab9-b360-722e6cfec998" />
+
+
 
 
