@@ -1,4 +1,4 @@
-# NSCET RAG-Based College Website Chatbot
+# NSCET RAG-Based College Website Mini-Chatbot
 
 A free, local RAG (Retrieval-Augmented Generation) chatbot for the NSCET website. It answers questions using only the official NSCET website content, and links back to the source page on every answer.
 
