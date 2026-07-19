@@ -1,0 +1,290 @@
+[
+  {
+    "url": "https://www.nscet.org",
+    "slug": "home",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\home.html",
+    "title": "Home | NSCET",
+    "link_text": ""
+  },
+  {
+    "url": "https://www.nscet.org/contact",
+    "slug": "contact",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\contact.html",
+    "title": "Home | NSCET",
+    "link_text": ""
+  },
+  {
+    "url": "https://www.nscet.org/about",
+    "slug": "about",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\about.html",
+    "title": "About | NSCET",
+    "link_text": "About us: Overview"
+  },
+  {
+    "url": "https://www.nscet.org/aff_accr",
+    "slug": "aff-accr",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\aff-accr.html",
+    "title": "Affiliation & Accrediation - NSCET",
+    "link_text": "Affiliation & Accrediation"
+  },
+  {
+    "url": "https://www.nscet.org/administration/leadership.php",
+    "slug": "administration-leadership-php",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\administration-leadership-php.html",
+    "title": "Academic Leadership | NSCET",
+    "link_text": "Academic Leadership"
+  },
+  {
+    "url": "https://www.nscet.org/detail_acadamics",
+    "slug": "detail-acadamics",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\detail-acadamics.html",
+    "title": "Acadamics - NSCET",
+    "link_text": "Details of Academic Programs"
+  },
+  {
+    "url": "https://www.nscet.org/academic_calendar",
+    "slug": "academic-calendar",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\academic-calendar.html",
+    "title": "Academic calendar | NSCET",
+    "link_text": "Academic Calendar"
+  },
+  {
+    "url": "https://www.nscet.org/teaching",
+    "slug": "teaching",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\teaching.html",
+    "title": "Teaching | NSCET",
+    "link_text": "Teaching Faculty"
+  },
+  {
+    "url": "https://www.nscet.org/non-teaching",
+    "slug": "non-teaching",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\non-teaching.html",
+    "title": "Non-Teaching Faculty | NSCET",
+    "link_text": "Non-Teaching Faculty"
+  },
+  {
+    "url": "https://www.nscet.org/admission",
+    "slug": "admission",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\admission.html",
+    "title": "Admission | NSCET",
+    "link_text": "Admission details"
+  },
+  {
+    "url": "https://www.nscet.org/admission/refund_policy.php",
+    "slug": "admission-refund-policy-php",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\admission-refund-policy-php.html",
+    "title": "Refund Policy | NSCET",
+    "link_text": "Refund Policy"
+  },
+  {
+    "url": "https://www.nscet.org/department/?dept=cse",
+    "slug": "department-dept-cse",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\department-dept-cse.html",
+    "title": "Computer Science and Engineering | NSCET",
+    "link_text": "B.E. Computer Science & Engineering"
+  },
+  {
+    "url": "https://www.nscet.org/department/?dept=mcs",
+    "slug": "department-dept-mcs",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\department-dept-mcs.html",
+    "title": "ME Computer Science and Engineering | NSCET",
+    "link_text": "M.E. Computer Science & Engineering"
+  },
+  {
+    "url": "https://www.nscet.org/department/?dept=ai-and-ds",
+    "slug": "department-dept-ai-and-ds",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\department-dept-ai-and-ds.html",
+    "title": "Artificial Intelligence & Data Science | NSCET",
+    "link_text": "B.Tech. Artificial Intelligence & Data Science"
+  },
+  {
+    "url": "https://www.nscet.org/department/?dept=it",
+    "slug": "department-dept-it",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\department-dept-it.html",
+    "title": "Information Technology | NSCET",
+    "link_text": "B.Tech. Information Technology"
+  },
+  {
+    "url": "https://www.nscet.org/department/?dept=mech",
+    "slug": "department-dept-mech",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\department-dept-mech.html",
+    "title": "Mechanical Engineering | NSCET",
+    "link_text": "B.E. Mechanical Engineering"
+  },
+  {
+    "url": "https://www.nscet.org/department/?dept=mfe",
+    "slug": "department-dept-mfe",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\department-dept-mfe.html",
+    "title": "Manufacture Engineering | NSCET",
+    "link_text": "M.E Manufacturing Engineering"
+  },
+  {
+    "url": "https://www.nscet.org/department/?dept=civil",
+    "slug": "department-dept-civil",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\department-dept-civil.html",
+    "title": "Civil Engineering | NSCET",
+    "link_text": "B.E. Civil Engineering"
+  },
+  {
+    "url": "https://www.nscet.org/department/?dept=se",
+    "slug": "department-dept-se",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\department-dept-se.html",
+    "title": "Structural Engineering | NSCET",
+    "link_text": "M.E. Structural Engineering"
+  },
+  {
+    "url": "https://www.nscet.org/department/?dept=ece",
+    "slug": "department-dept-ece",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\department-dept-ece.html",
+    "title": "Electronics and Communication Engineering | NSCET",
+    "link_text": "B.E. Electronics & Communication Engineering"
+  },
+  {
+    "url": "https://www.nscet.org/department/?dept=eee",
+    "slug": "department-dept-eee",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\department-dept-eee.html",
+    "title": "Electrical and Electronics Engineering | NSCET",
+    "link_text": "B.E. Electrical and Electronics Engineering"
+  },
+  {
+    "url": "https://www.nscet.org/department/?dept=est",
+    "slug": "department-dept-est",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\department-dept-est.html",
+    "title": "ME Embedded System and Technologies | NSCET",
+    "link_text": "M.E. Embedded System and Technology"
+  },
+  {
+    "url": "https://www.nscet.org/department/?dept=s-and-h",
+    "slug": "department-dept-s-and-h",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\department-dept-s-and-h.html",
+    "title": "Science and Humanities | NSCET",
+    "link_text": "Department of Science and Humanities"
+  },
+  {
+    "url": "https://www.nscet.org/hostel/boys_hostel",
+    "slug": "hostel-boys-hostel",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\hostel-boys-hostel.html",
+    "title": "Boys Hostel | NSCET",
+    "link_text": "Boys Hostel"
+  },
+  {
+    "url": "https://www.nscet.org/hostel/girls_hostel",
+    "slug": "hostel-girls-hostel",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\hostel-girls-hostel.html",
+    "title": "Girls Hostel | NSCET",
+    "link_text": "Girls Hostel"
+  },
+  {
+    "url": "https://www.nscet.org/placement",
+    "slug": "placement",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\placement.html",
+    "title": "Placements | NSCET",
+    "link_text": "Placements"
+  },
+  {
+    "url": "https://www.nscet.org/clubs_and_chapters",
+    "slug": "clubs-and-chapters",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\clubs-and-chapters.html",
+    "title": "Clubs & Chapters | NSCET",
+    "link_text": "Clubs & Chapters"
+  },
+  {
+    "url": "https://www.nscet.org/aff_accr/files/aicte.PDF",
+    "slug": "aff-accr-files-aicte-pdf",
+    "content_type": "pdf",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\aff-accr-files-aicte-pdf.pdf",
+    "title": "AICTE Approval",
+    "link_text": "AICTE Approval"
+  },
+  {
+    "url": "https://www.nscet.org/aff_accr/files/AU 2024-25.pdf",
+    "slug": "aff-accr-files-au-2024-25-pdf",
+    "content_type": "pdf",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\aff-accr-files-au-2024-25-pdf.pdf",
+    "title": "AU Affiliation",
+    "link_text": "AU Affiliation"
+  },
+  {
+    "url": "https://www.nscet.org/files/FEE_REFUND_POLICY.pdf",
+    "slug": "files-fee-refund-policy-pdf",
+    "content_type": "pdf",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\files-fee-refund-policy-pdf.pdf",
+    "title": "Fee Refund Policy",
+    "link_text": "Fee Refund Policy"
+  },
+  {
+    "url": "https://www.nscet.org/assets/pdf/academic_calendars/REVISED Academic Calendar 2025-26.pdf",
+    "slug": "assets-pdf-academic-calendars-revised-academic-calendar-2025-26-pdf",
+    "content_type": "pdf",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\assets-pdf-academic-calendars-revised-academic-calendar-2025-26-pdf.pdf",
+    "title": "Academic Calendar 2025-2026 Even Sem",
+    "link_text": "Academic Calendar 2025-2026 Even Sem"
+  },
+  {
+    "url": "https://www.nscet.org/files/Academic Calendar 2024 -25.pdf",
+    "slug": "files-academic-calendar-2024-25-pdf",
+    "content_type": "pdf",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\files-academic-calendar-2024-25-pdf.pdf",
+    "title": "Academic Calendar 2024-2025",
+    "link_text": "Academic Calendar 2024-2025"
+  },
+  {
+    "url": "https://www.nscet.org/assets/pdf/academic_calendars/2023-24 EVEN SEM.pdf",
+    "slug": "assets-pdf-academic-calendars-2023-24-even-sem-pdf",
+    "content_type": "pdf",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\assets-pdf-academic-calendars-2023-24-even-sem-pdf.pdf",
+    "title": "Academic Calendar 2023-2024 Even Sem",
+    "link_text": "Academic Calendar 2023-2024 Even Sem"
+  },
+  {
+    "url": "https://www.nscet.org/assets/pdf/academic_calendars/2023-24 ODD SEM.pdf",
+    "slug": "assets-pdf-academic-calendars-2023-24-odd-sem-pdf",
+    "content_type": "pdf",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\assets-pdf-academic-calendars-2023-24-odd-sem-pdf.pdf",
+    "title": "Academic Calendar 2023-2024 ODD Sem",
+    "link_text": "Academic Calendar 2023-2024 ODD Sem"
+  },
+  {
+    "url": "https://www.nscet.org/admission/Refund_fees.pdf",
+    "slug": "admission-refund-fees-pdf",
+    "content_type": "pdf",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\admission-refund-fees-pdf.pdf",
+    "title": "Download PDF",
+    "link_text": "Download PDF"
+  },
+  {
+    "url": "https://www.nscet.org/department",
+    "slug": "department",
+    "content_type": "html",
+    "file_path": "D:\\final_yr_proj\\nscet-minirag-chatbot\\data\\raw\\department.html",
+    "title": "Home | NSCET",
+    "link_text": "Home"
+  }
+]

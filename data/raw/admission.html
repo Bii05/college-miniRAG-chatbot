@@ -1,0 +1,1452 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admission | NSCET</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css" integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js" integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/" crossorigin="anonymous"></script>
+
+  <!-- custom css -->
+  <link rel="stylesheet" href="../assets/css/resources/style.css">
+  <link rel="stylesheet" href="../assets/css/admission/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+
+
+  <!-- custom js -->
+  <script src="https://kit.fontawesome.com/181ea7bd20.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+  <style>.college_affiliation {
+    font-size: 16px;
+    font-weight: normal;
+    margin-top: 5px;
+    color: #333;
+}
+.logo-img {
+    width: 100px; /* You can adjust to 120px or 150px as needed */
+    height: 100px;
+    object-fit: contain;
+}
+.naac_logo{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.college-logo-header-container{
+    width:100%;
+    height:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.btn-blink {
+    animation: blinkGrievance 1.5s linear infinite;
+    font-weight: bold;
+}
+@keyframes blinkGrievance {
+    50% { opacity: 0.5; }
+}
+</style>
+
+<div class="main_top_header">
+    <div class="college_main_logo">
+        <div class="college_logo">
+            <div class = "college-logo-header-container">
+                <a href="https://www.nscet.org/">
+                    <img src="https://nscet.org/main_images/College_logo.webp" alt="College Logo" class = "collge-logo-pic">
+                </a>
+            </div>
+            
+        </div>
+        
+        <div class="navbar_head_text">
+            <h2>Theni Melapettai Hindu Nadargal Uravinmurai</h2>
+            <h2 class="college_name_head">NADAR SARASWATHI COLLEGE OF ENGINEERING & TECHNOLOGY</h2>
+    
+            <p class="college_affiliation">
+                Approved by <strong>AICTE</strong>, New Delhi & Affiliated to <strong>Anna University</strong>, Chennai<br>
+                Accredited by <strong>NAAC with 'A' Grade </strong>| Recognized under <strong> 2(f) of the UGC Act, 1956 </strong> <br> An <strong>ISO 9001:2015</strong> Certified Institution<br>
+                Vadapudupatti, Annanji (PO), Theni - 625531.
+            </p>
+        </div>
+        <div class="naac_logo">
+            <img class="logo-img" src="https://nscet.org/main_images/naac.png" alt="">
+        </div>
+    </div>
+    
+    <!-- <div class="college_logos">
+        <div class="karmarajar_logo">
+            <img src="https://nscet.org/main_images/kamarajar_logo.webp" alt="">
+        </div>
+        <div class="naac_logo">
+            <img src="https://nscet.org/main_images/naac.png" alt="">
+        </div>
+
+        <div class="rank_logo">
+            <img src="https://nscet.org/main_images/rank.png" alt="">
+        </div>
+    </div> -->
+
+    <div class="social_media">
+        <div class="top-social">
+            <div>
+                <a href="./contact/" class="fixed-twitter" target="_blank"><i class="fa-solid fa-address-book"></i></a>
+            </div>
+            <div>
+                <a href="https://www.linkedin.com/company/nscet/" class="fixed-linkedin" target="_blank"><i class="fa fa-linkedin"></i></a>
+            </div>
+            <div>
+                <a href="https://www.youtube.com/@NSCETeConnect" class="fixed-instagrem" target="_blank"><i class="fa fa-youtube"></i></a>
+            </div>
+            <div>
+                <a href="https://www.instagram.com/nscettmhnu/" class="fixed-twitter" target="_blank"><i class="fa fa-instagram"></i> </a>
+            </div>
+        </div>
+    </div>
+    
+    <div id="search-main_box">
+    <input id="searchBox" type="text" placeholder="Search NSCET..." />
+    <ul id="results"></ul>
+    </div>
+
+    <div class="alerts_section" style="display: flex; flex-direction: column; gap: 12px; align-items: flex-end; padding-top: 10px; margin-right: 25px;">
+        <a href="https://forms.gle/ZQYs4KRbVJfyGV25A" target="_blank" class="btn btn-danger btn-blink btn-sm" style="font-size: 0.8rem; padding: 0.2rem 0.6rem;">
+            If any grievance, click this.
+        </a>
+        <a href="/Information_corner/">
+            <button class="btn custom_dropdown" type="button" id="dropdownMenuButton">
+            Information Corner
+        </button>
+        </a>
+        <!-- <div class="dropdown-menu custome-dropdown-menu" aria-labelledby="dropdownMenuButton">
+            <a class="dropdown-item" href="./Information_corner/#Circular">Circular and Notices</a>
+            <a class="dropdown-item" href="./Information_corner/#Announcements">Announcements</a>
+            <a class="dropdown-item" href="./Information_corner/#Newsletters">Newsletters</a>
+            <a class="dropdown-item" href="./Information_corner/#News & Recent events">News & Recent events</a>
+            <a class="dropdown-item" href="./Information_corner/#Job Openings">Reservation Roster</a>
+            <a class="dropdown-item" href="./Information_corner/#Reservation Roster">Job Openings</a>
+        </div> -->
+    </div>
+
+</div>
+<div class="navbar" id="navbar">
+    <ul>
+
+        <li>
+
+    <div class="dropdown">
+        <button class="btn custom_dropdown " type="button" id="dropdownMenuButton"
+            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            ABOUT US
+        </button>
+        <div class="dropdown-menu custome-dropdown-menu" aria-labelledby="dropdownMenuButton">
+            <a class="dropdown-item" href="/about/">About us: Overview</a>
+            <a class="dropdown-item" href="/act_and_statutes/index.php">Act and Statutes</a>
+            <a class="dropdown-item" href="/Idp/">Institutional Development Plan</a>
+            <!--<a class="dropdown-item" href="/principal/">Principal</a>-->
+            <!-- <a class="dropdown-item" href="#">Organisation</a> -->
+            <a class="dropdown-item" href="/aff_accr">Affiliation & Accrediation</a>
+            <a class="dropdown-item" href="/files/AR.pdf">Annual Reports</a>
+            <a class="dropdown-item" href="/files/AC.pdf">Annual Accounts</a>
+
+        </div>
+    </div>
+
+</li>
+<li>
+    <div class="dropdown">
+        <button class="btn custom_dropdown " type="button" id="dropdownMenuButton"
+            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            Administration
+        </button>
+        <div class="dropdown-menu custome-dropdown-menu" aria-labelledby="dropdownMenuButton">
+            <a class="dropdown-item" href="/administration/">TMHNU Trust</a>
+            <a class="dropdown-item" href="/principal/">Principal</a>
+            <a class="dropdown-item" href="/administration/financeofficer.php">Finance officer</a>
+            <a class="dropdown-item" href="/control_of_exam">Controller of Examination</a>
+            <a class="dropdown-item" href="/administration/ombudsperson.php">ombudsperson</a>
+            <a class="dropdown-item" href="/governing_counseling/">governing council</a>
+            <a class="dropdown-item" href="/icc/">Internal Complaints Committee</a>
+            <a class="dropdown-item" href="/administration/leadership.php">Academic Leadership</a>
+        </div>
+    </div>
+
+</li>
+
+
+
+
+<li>
+    <div class="dropdown">
+        <button class="btn custom_dropdown " type="button" id="dropdownMenuButton"
+            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            Academics
+        </button>
+        <div class="dropdown-menu custome-dropdown-menu" aria-labelledby="dropdownMenuButton">
+            <a class="dropdown-item" href="/detail_acadamics">Details of Academic Programs</a>
+            <a class="dropdown-item" href="/academic_calendar/">Academic Calendar</a>
+            <a class="dropdown-item" href="/detail_acadamics/#Statutes">Statutes/Ordinances Pertaining</a>
+
+            <a class="dropdown-item" href="/teaching/">Teaching Faculty</a>
+            <a class="dropdown-item" href="/non-teaching/">Non-Teaching Faculty</a>
+            <a class="dropdown-item" href="/iqac/">IQAC</a>
+            <a class="dropdown-item" href="/library/">Library</a>
+            <a class="dropdown-item" href="/mou/">Industry Collaboration</a>
+
+        </div>
+    </div>
+</li>
+
+
+
+
+<li>
+
+    <div class="dropdown">
+        <button class="btn custom_dropdown " type="button" id="dropdownMenuButton"
+            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            Admissions & Fee
+        </button>
+        <div class="dropdown-menu custome-dropdown-menu" aria-labelledby="dropdownMenuButton">
+            <a class="dropdown-item" href="/admission/#overview">Admission details</a>
+            <a class="dropdown-item" href="/admission/#prospectus">Prospectus</a>
+            <a class="dropdown-item" href="/admission/#process">Admission process</a>
+            <a class="dropdown-item" href="/admission/#form">Enquiry Form</a>
+            <a class="dropdown-item" href="/admission/refund_policy.php">Refund Policy</a>
+
+        </div>
+    </div>
+</li>
+
+<li>
+
+    <div class="dropdown">
+        <button class="btn custom_dropdown " type="button" id="dropdownMenuButton"
+            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            Department
+        </button>
+        
+        <!-- Department Dropdown -->
+        <div class="dropdown-menu custome-dropdown-menu" aria-labelledby="dropdownMenuButton">
+            <div class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#">Faculty Of Computer Science &amp; Engineering</a>
+                <div class="dropdown-menu">
+                   <a class="dropdown-item" href="/department/?dept=cse">B.E. Computer Science &amp; Engineering</a> 
+                   <a class="dropdown-item" href="/department/?dept=mcs">M.E. Computer Science &amp; Engineering</a>
+                   <a class="dropdown-item" href="/department/?dept=ai-and-ds">B.Tech. Artificial Intelligence &amp; Data Science</a>
+                   <a class="dropdown-item" href="/department/?dept=it">B.Tech. Information Technology</a>
+                </div>
+            </div>
+            
+            <!-- MECH -->
+            <div class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#">Faculty Of Mechanical Engineering</a>
+                <div class="dropdown-menu">
+                    <a class="dropdown-item" href="/department/?dept=mech">B.E. Mechanical Engineering</a>
+                    <a class="dropdown-item" href="/department/?dept=mfe">M.E Manufacturing Engineering</a> 
+                </div>
+            </div>
+            
+            <!-- CIVIL -->
+            <div class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#">Faculty Of Civil Engineering</a>
+                <div class="dropdown-menu">
+                    <a class="dropdown-item" href="/department/?dept=civil">B.E. Civil Engineering</a>
+                    <a class="dropdown-item" href="/department/?dept=se">M.E. Structural Engineering</a>
+                </div>
+            </div>
+            <!-- ECE -->
+             <div class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#">Faculty Of Electronics Engineering</a>
+                <div class="dropdown-menu">
+            <a class="dropdown-item" href="/department/?dept=ece">B.E. Electronics &amp; Communication Engineering</a>
+             
+            </div>
+            </div>
+            <div class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#">Faculty Of Electrical Engineering</a>
+                <div class="dropdown-menu">
+            <a class="dropdown-item" href="/department/?dept=eee">B.E. Electrical and Electronics Engineering</a>
+             <a class="dropdown-item" href="/department/?dept=est">M.E. Embedded System and Technology </a>
+             </div>
+            </div>
+             <a class="dropdown-item" href="/department/?dept=s-and-h">Department of Science and Humanities</a>
+        </div>
+        
+        
+        <!--<div class="dropdown-menu custome-dropdown-menu" aria-labelledby="dropdownMenuButton">
+            <a class="dropdown-item"><strong>UNDER GRADUATE</strong></a>
+            <a class="dropdown-item" href="/department/?dept=cse">B.E. Computer Science &amp; Engineering</a>
+            <a class="dropdown-item" href="/department/?dept=civil">B.E. Civil Engineering</a>
+            <a class="dropdown-item" href="/department/?dept=ece">B.E. Electronics &amp; Communication Engineering</a>
+            <a class="dropdown-item" href="/department/?dept=eee">B.E. Electrical and Electronics Engineering</a>
+            <a class="dropdown-item" href="/department/?dept=mech">B.E. Mechanical Engineering</a>
+            <a class="dropdown-item" href="/department/?dept=ai-and-ds">B.Tech. Artificial Intelligence &amp; Data Science</a>
+            <a class="dropdown-item" href="/department/?dept=it">B.Tech. Information Technology</a>
+
+            <a class="dropdown-item" href="/department/?dept=se">Structural Engineering</a>
+            <a class="dropdown-item" href="/department/?dept=mfe">Manufacturing Engineering</a> 
+             <a class="dropdown-item" href="/department/?dept=s-and-h">Science and Humanities</a>
+        </div>-->
+    </div>
+
+</li>
+<li>
+
+    <div class="dropdown">
+        <button class="btn custom_dropdown " type="button" id="dropdownMenuButton"
+            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            Research
+        </button>
+        <div class="dropdown-menu custome-dropdown-menu" aria-labelledby="dropdownMenuButton">
+            <a class="dropdown-item" href="/research/rndcell.php">research and development cell</a>
+            <a class="dropdown-item" href="/research">research statistics</a>
+
+            <a class="dropdown-item" href="/research/centre.php">research Centre</a>
+            <a class="dropdown-item" href="/research/edc.php">Entrepreneurship Development Cell</a>
+            <a class="dropdown-item" href="/mou/">Industry Collaboration</a>
+
+        </div>
+    </div>
+
+</li>
+
+<li>
+    <div class="dropdown">
+        <button class="btn custom_dropdown " type="button" id="dropdownMenuButton"
+            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            E - Learning
+        </button>
+        <div class="dropdown-menu custome-dropdown-menu" aria-labelledby="dropdownMenuButton">
+            <a class="dropdown-item" href="/e-learning/infosys_springboard.php">infosys springboard</a>
+            <a class="dropdown-item" href="/e-learning/nptel.php">NPTEl</a>
+
+        </div>
+    </div>
+</li>
+
+
+<!--<li>-->
+
+<!--    <div class="dropdown">-->
+<!--        <button class="btn custom_dropdown " type="button" id="dropdownMenuButton"-->
+<!--            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">-->
+<!--            Facilities-->
+<!--        </button>-->
+<!--        <div class="dropdown-menu custome-dropdown-menu" aria-labelledby="dropdownMenuButton">-->
+<!--        <a class="dropdown-item" href="/infrastructure">Infrastructure</a>-->
+<!--<a class="dropdown-item" href="#">Administration Services</a>-->
+<!--            <a class="dropdown-item" href="/sports_facilites/">Sports Facilities</a>-->
+<!--            <a class="dropdown-item" href="/health/">Health Facilities</a>-->
+<!-- <a class="dropdown-item" href="#">Canteen</a> -->
+<!-- <a class="dropdown-item" href="#">Hostel</a> -->
+<!--            <a class="dropdown-item" href="/transport/">Transport Facilities</a>-->
+<!-- <a class="dropdown-item" href="#">IT Infrastructure</a> -->
+<!-- <a class="dropdown-item" href="#">Health Centre</a> -->
+<!-- <a class="dropdown-item" href="#">Security</a> -->
+<!-- <a class="dropdown-item" href="#">Lecture Capturing System</a> -->
+<!-- <a class="dropdown-item" href="#">Green Campus</a>
+<!--        <a class="dropdown-item" href="#">Energy Conservation</a>-->
+<!--        <a class="dropdown-item" href="#">Water Conservation</a> -->
+
+<!-- <a class="dropdown-item" href="#">Maintenance</a> -->
+
+<!--        </div>-->
+<!--    </div>-->
+
+<!--</li>-->
+
+
+<li>
+
+    <div class="dropdown">
+        <button class="btn custom_dropdown " type="button" id="dropdownMenuButton"
+            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            Student Life
+        </button>
+        <div class="dropdown-menu custome-dropdown-menu" aria-labelledby="dropdownMenuButton">
+            <a class="dropdown-item" href="/sports/">Sports</a>
+            <a class="dropdown-item" href="/nss/">Nss</a>
+            <a class="dropdown-item" href="/hostel/boys_hostel/">Boys Hostel</a>
+            <a class="dropdown-item" href="/hostel/girls_hostel/">Girls Hostel</a>
+            <a class="dropdown-item" href="/placement/">Placements</a>
+            <a class="dropdown-item" href="/sgrc/">Grievance Redressal </a>
+            <a class="dropdown-item" href="/anti_ragging/">Anti-Ragging Cell</a>
+            <a class="dropdown-item" href="/eoc/">Equal Opportunity Cell</a>
+
+            <!-- <a class="dropdown-item" href="#">SEDG</a>
+            <a class="dropdown-item" href="#"> Specially-Abled Support </a> -->
+
+            <!-- <a class="dropdown-item" href="/sports_facilites/">Sports Facilities</a> -->
+            <a class="dropdown-item" href="/medical_facility/">Health & Medical Facilities</a>
+            <!-- <a class="dropdown-item" href="/"> Facility</a> -->
+            <!-- <a class="dropdown-item" href="#">Canteen</a> -->
+            <!-- <a class="dropdown-item" href="#">Hostel</a> -->
+            <a class="dropdown-item" href="/transport/">Transport Facilities</a>
+            <a class="dropdown-item" href="/sedg/">SEDG</a>
+
+        </div>
+    </div>
+
+</li>
+
+<li>
+    <a href="/alumni/" class="btn custom_dropdown dropdown text-decoration-none">
+        Alumni
+    </a>
+</li>
+
+<li>
+    <a href="/gallery/" class="btn custom_dropdown dropdown text-decoration-none">
+        Gallery
+    </a>
+</li>
+
+<li>
+    <a href="/contact/" class="btn custom_dropdown dropdown text-decoration-none">
+        contacts
+    </a>
+</li>
+<li>
+    <div class="dropdown">
+        <button class="btn custom_dropdown " type="button" id="dropdownMenuButton"
+            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            More
+        </button>
+        <div class="dropdown-menu custome-dropdown-menu naac_dropdown dropdown-menu-right" aria-labelledby="dropdownMenuButton">
+            <a href="https://nscet.org/waves25/" class="dropdown-item">Waves'25</a>
+              <a href="/clubs_and_chapters/" class="dropdown-item">Clubs & Chapters</a>
+            <a href="/NIRF/" class="dropdown-item">NIRF</a>
+            <a href="/rti" class="dropdown-item">RTI</a>
+            <a href="/naac/ssr/index.php" class="dropdown-item">SSR </a>
+            <a class="dropdown-item" href="/ICRTT2026/">ICRTT 26</a>
+            <a class="dropdown-item" href="/ICEECE2026/">ICEECE26</a>
+            <a class="dropdown-item" href="/ampse25">AMPSE25 </a>
+            <a class="dropdown-item" href="/icams2k25/">ICAMS 2K25</a>
+             <a class="dropdown-item" href="https://nscet.org/iqarena/">IQARENA</a>
+        </div>
+    </div>
+</li>
+
+
+
+
+<style>
+    #searchBox {
+        width: 100%;
+        padding: 5px 8px;
+        font-size: 16px;
+        border: 2px solid #004085;
+        border-radius: 8px;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', sans-serif;
+        outline: none;
+
+    }
+
+    #search-main_box {
+        position: absolute;
+        z-index: 3;
+        right: 14%;
+        bottom: 0%;
+
+    }
+
+    #searchBox:focus {
+        border-color: #0069d9;
+        box-shadow: 0 0 5px rgba(0, 105, 217, 0.5);
+    }
+
+    #results {
+        display: block !important;
+        position: absolute;
+        top: 110%;
+        left: 0;
+        right: 0;
+        background: white;
+        border-radius: 0 0 8px 8px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        max-height: 250px;
+        overflow-y: auto;
+        z-index: 1000;
+        margin: 0;
+        padding: 0;
+        list-style-type: none;
+    }
+
+    #results li {
+        display: block;
+        text-align: left;
+        padding: 12px 15px;
+        border-bottom: 1px solid #f1f1f1;
+        font-size: 15px;
+        font-family: 'Segoe UI', sans-serif;
+        transition: background-color 0.2s ease;
+        cursor: pointer;
+    }
+
+    #results li:last-child {
+        border-bottom: none;
+    }
+
+    title {
+        text-transform: uppercase;
+    }
+
+    #results li:hover {
+        background-color: #f8f9fa;
+    }
+
+    #results a {
+        text-decoration: none;
+        color: #212529;
+        display: block;
+    }
+
+    #results a:hover {
+        color: #0056b3;
+    }
+    
+    .dropdown-menu .dropdown-submenu {
+        position: relative;
+    }
+    .dropdown-menu .dropdown-submenu .dropdown-menu {
+        top: 0;
+        left: 100%;
+        margin-left: 0.1rem;
+        display: none;
+    }
+    
+    .dropdown-menu .dropdown-submenu .dropdown-menu.show {
+        display: block;
+    }
+</style>
+
+<!-- Load query and Bootstrap js --->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<script>
+    // Guard against duplicate execution when navlinks.php is included multiple times
+    if (typeof window.searchInitialized === 'undefined') {
+        window.searchInitialized = true;
+        let pages = [];
+        async function initSearch() {
+            const res = await fetch('/search.json');
+            pages = await res.json();
+            document.getElementById('searchBox').addEventListener('input', e => {
+                const q = e.target.value.trim().toLowerCase();
+                const results = q ?
+                    pages.filter(p =>
+                        p.title.toLowerCase().includes(q) // ||p.content.toLowerCase().includes(q)
+                    ) : [];
+                document.getElementById('results').innerHTML = results.slice(0, 10)
+                    .map(p => `<li><a href="${p.url}">${p.title}</a></li>`)
+                    .join('') || '<li>No results found</li>';
+            });
+        }
+        window.onload = initSearch;
+    }
+    
+    // Faculty submenu toggle - using mouseenter/mouseleave for hover effect
+    $(document).ready(function() {
+        // Close submenus when clicking outside
+        $(document).on('click', function(e) {
+            if (!$(e.target).closest('.dropdown-submenu').length) {
+                $('.dropdown-submenu .dropdown-menu').removeClass('show');
+            }
+        });
+        
+        // Show submenu on hover
+        $('.dropdown-submenu').hover(
+            function() {
+                $(this).find('.dropdown-menu').first().addClass('show');
+            },
+            function() {
+                $(this).find('.dropdown-menu').first().removeClass('show');
+            }
+        );
+        
+        // Stop propagation on submenu clicks to prevent main dropdown from closing
+        $('.dropdown-submenu .dropdown-menu').on('click', function(e) {
+            e.stopPropagation();
+        });
+    });
+
+</script>
+
+<!-- <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet"> -->
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7JPNWT20HS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-7JPNWT20HS');
+</script>
+    </ul>
+
+
+
+</div>
+
+<!-- mobile navigaton bar -->
+<div id="mobile_navigation_bar">
+    <div class="mobile_navigation">
+
+        <div class="college_logo">
+            <a href="https://www.nscet.org/"> <img src="https://nscet.org/main_images/College_logo_white.webp" alt=""></a>
+        </div>
+
+        <div class="nav_switch">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <div class="navigations_lists">
+            <div class="college_logos">
+                <div class="karmarajar_logo">
+                    <img src="https://nscet.org/main_images/kamarajar_logo.webp" alt="">
+                </div>
+                <div class="naac_logo">
+                    <img src="https://nscet.org/main_images/naac.png" alt="">
+                </div>
+            </div>
+            <ul>
+                <li>
+
+    <div class="dropdown">
+        <button class="btn custom_dropdown " type="button" id="dropdownMenuButton"
+            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            ABOUT US
+        </button>
+        <div class="dropdown-menu custome-dropdown-menu" aria-labelledby="dropdownMenuButton">
+            <a class="dropdown-item" href="/about/">About us: Overview</a>
+            <a class="dropdown-item" href="/act_and_statutes/index.php">Act and Statutes</a>
+            <a class="dropdown-item" href="/Idp/">Institutional Development Plan</a>
+            <!--<a class="dropdown-item" href="/principal/">Principal</a>-->
+            <!-- <a class="dropdown-item" href="#">Organisation</a> -->
+            <a class="dropdown-item" href="/aff_accr">Affiliation & Accrediation</a>
+            <a class="dropdown-item" href="/files/AR.pdf">Annual Reports</a>
+            <a class="dropdown-item" href="/files/AC.pdf">Annual Accounts</a>
+
+        </div>
+    </div>
+
+</li>
+<li>
+    <div class="dropdown">
+        <button class="btn custom_dropdown " type="button" id="dropdownMenuButton"
+            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            Administration
+        </button>
+        <div class="dropdown-menu custome-dropdown-menu" aria-labelledby="dropdownMenuButton">
+            <a class="dropdown-item" href="/administration/">TMHNU Trust</a>
+            <a class="dropdown-item" href="/principal/">Principal</a>
+            <a class="dropdown-item" href="/administration/financeofficer.php">Finance officer</a>
+            <a class="dropdown-item" href="/control_of_exam">Controller of Examination</a>
+            <a class="dropdown-item" href="/administration/ombudsperson.php">ombudsperson</a>
+            <a class="dropdown-item" href="/governing_counseling/">governing council</a>
+            <a class="dropdown-item" href="/icc/">Internal Complaints Committee</a>
+            <a class="dropdown-item" href="/administration/leadership.php">Academic Leadership</a>
+        </div>
+    </div>
+
+</li>
+
+
+
+
+<li>
+    <div class="dropdown">
+        <button class="btn custom_dropdown " type="button" id="dropdownMenuButton"
+            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            Academics
+        </button>
+        <div class="dropdown-menu custome-dropdown-menu" aria-labelledby="dropdownMenuButton">
+            <a class="dropdown-item" href="/detail_acadamics">Details of Academic Programs</a>
+            <a class="dropdown-item" href="/academic_calendar/">Academic Calendar</a>
+            <a class="dropdown-item" href="/detail_acadamics/#Statutes">Statutes/Ordinances Pertaining</a>
+
+            <a class="dropdown-item" href="/teaching/">Teaching Faculty</a>
+            <a class="dropdown-item" href="/non-teaching/">Non-Teaching Faculty</a>
+            <a class="dropdown-item" href="/iqac/">IQAC</a>
+            <a class="dropdown-item" href="/library/">Library</a>
+            <a class="dropdown-item" href="/mou/">Industry Collaboration</a>
+
+        </div>
+    </div>
+</li>
+
+
+
+
+<li>
+
+    <div class="dropdown">
+        <button class="btn custom_dropdown " type="button" id="dropdownMenuButton"
+            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            Admissions & Fee
+        </button>
+        <div class="dropdown-menu custome-dropdown-menu" aria-labelledby="dropdownMenuButton">
+            <a class="dropdown-item" href="/admission/#overview">Admission details</a>
+            <a class="dropdown-item" href="/admission/#prospectus">Prospectus</a>
+            <a class="dropdown-item" href="/admission/#process">Admission process</a>
+            <a class="dropdown-item" href="/admission/#form">Enquiry Form</a>
+            <a class="dropdown-item" href="/admission/refund_policy.php">Refund Policy</a>
+
+        </div>
+    </div>
+</li>
+
+<li>
+
+    <div class="dropdown">
+        <button class="btn custom_dropdown " type="button" id="dropdownMenuButton"
+            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            Department
+        </button>
+        
+        <!-- Department Dropdown -->
+        <div class="dropdown-menu custome-dropdown-menu" aria-labelledby="dropdownMenuButton">
+            <div class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#">Faculty Of Computer Science &amp; Engineering</a>
+                <div class="dropdown-menu">
+                   <a class="dropdown-item" href="/department/?dept=cse">B.E. Computer Science &amp; Engineering</a> 
+                   <a class="dropdown-item" href="/department/?dept=mcs">M.E. Computer Science &amp; Engineering</a>
+                   <a class="dropdown-item" href="/department/?dept=ai-and-ds">B.Tech. Artificial Intelligence &amp; Data Science</a>
+                   <a class="dropdown-item" href="/department/?dept=it">B.Tech. Information Technology</a>
+                </div>
+            </div>
+            
+            <!-- MECH -->
+            <div class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#">Faculty Of Mechanical Engineering</a>
+                <div class="dropdown-menu">
+                    <a class="dropdown-item" href="/department/?dept=mech">B.E. Mechanical Engineering</a>
+                    <a class="dropdown-item" href="/department/?dept=mfe">M.E Manufacturing Engineering</a> 
+                </div>
+            </div>
+            
+            <!-- CIVIL -->
+            <div class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#">Faculty Of Civil Engineering</a>
+                <div class="dropdown-menu">
+                    <a class="dropdown-item" href="/department/?dept=civil">B.E. Civil Engineering</a>
+                    <a class="dropdown-item" href="/department/?dept=se">M.E. Structural Engineering</a>
+                </div>
+            </div>
+            <!-- ECE -->
+             <div class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#">Faculty Of Electronics Engineering</a>
+                <div class="dropdown-menu">
+            <a class="dropdown-item" href="/department/?dept=ece">B.E. Electronics &amp; Communication Engineering</a>
+             
+            </div>
+            </div>
+            <div class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#">Faculty Of Electrical Engineering</a>
+                <div class="dropdown-menu">
+            <a class="dropdown-item" href="/department/?dept=eee">B.E. Electrical and Electronics Engineering</a>
+             <a class="dropdown-item" href="/department/?dept=est">M.E. Embedded System and Technology </a>
+             </div>
+            </div>
+             <a class="dropdown-item" href="/department/?dept=s-and-h">Department of Science and Humanities</a>
+        </div>
+        
+        
+        <!--<div class="dropdown-menu custome-dropdown-menu" aria-labelledby="dropdownMenuButton">
+            <a class="dropdown-item"><strong>UNDER GRADUATE</strong></a>
+            <a class="dropdown-item" href="/department/?dept=cse">B.E. Computer Science &amp; Engineering</a>
+            <a class="dropdown-item" href="/department/?dept=civil">B.E. Civil Engineering</a>
+            <a class="dropdown-item" href="/department/?dept=ece">B.E. Electronics &amp; Communication Engineering</a>
+            <a class="dropdown-item" href="/department/?dept=eee">B.E. Electrical and Electronics Engineering</a>
+            <a class="dropdown-item" href="/department/?dept=mech">B.E. Mechanical Engineering</a>
+            <a class="dropdown-item" href="/department/?dept=ai-and-ds">B.Tech. Artificial Intelligence &amp; Data Science</a>
+            <a class="dropdown-item" href="/department/?dept=it">B.Tech. Information Technology</a>
+
+            <a class="dropdown-item" href="/department/?dept=se">Structural Engineering</a>
+            <a class="dropdown-item" href="/department/?dept=mfe">Manufacturing Engineering</a> 
+             <a class="dropdown-item" href="/department/?dept=s-and-h">Science and Humanities</a>
+        </div>-->
+    </div>
+
+</li>
+<li>
+
+    <div class="dropdown">
+        <button class="btn custom_dropdown " type="button" id="dropdownMenuButton"
+            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            Research
+        </button>
+        <div class="dropdown-menu custome-dropdown-menu" aria-labelledby="dropdownMenuButton">
+            <a class="dropdown-item" href="/research/rndcell.php">research and development cell</a>
+            <a class="dropdown-item" href="/research">research statistics</a>
+
+            <a class="dropdown-item" href="/research/centre.php">research Centre</a>
+            <a class="dropdown-item" href="/research/edc.php">Entrepreneurship Development Cell</a>
+            <a class="dropdown-item" href="/mou/">Industry Collaboration</a>
+
+        </div>
+    </div>
+
+</li>
+
+<li>
+    <div class="dropdown">
+        <button class="btn custom_dropdown " type="button" id="dropdownMenuButton"
+            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            E - Learning
+        </button>
+        <div class="dropdown-menu custome-dropdown-menu" aria-labelledby="dropdownMenuButton">
+            <a class="dropdown-item" href="/e-learning/infosys_springboard.php">infosys springboard</a>
+            <a class="dropdown-item" href="/e-learning/nptel.php">NPTEl</a>
+
+        </div>
+    </div>
+</li>
+
+
+<!--<li>-->
+
+<!--    <div class="dropdown">-->
+<!--        <button class="btn custom_dropdown " type="button" id="dropdownMenuButton"-->
+<!--            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">-->
+<!--            Facilities-->
+<!--        </button>-->
+<!--        <div class="dropdown-menu custome-dropdown-menu" aria-labelledby="dropdownMenuButton">-->
+<!--        <a class="dropdown-item" href="/infrastructure">Infrastructure</a>-->
+<!--<a class="dropdown-item" href="#">Administration Services</a>-->
+<!--            <a class="dropdown-item" href="/sports_facilites/">Sports Facilities</a>-->
+<!--            <a class="dropdown-item" href="/health/">Health Facilities</a>-->
+<!-- <a class="dropdown-item" href="#">Canteen</a> -->
+<!-- <a class="dropdown-item" href="#">Hostel</a> -->
+<!--            <a class="dropdown-item" href="/transport/">Transport Facilities</a>-->
+<!-- <a class="dropdown-item" href="#">IT Infrastructure</a> -->
+<!-- <a class="dropdown-item" href="#">Health Centre</a> -->
+<!-- <a class="dropdown-item" href="#">Security</a> -->
+<!-- <a class="dropdown-item" href="#">Lecture Capturing System</a> -->
+<!-- <a class="dropdown-item" href="#">Green Campus</a>
+<!--        <a class="dropdown-item" href="#">Energy Conservation</a>-->
+<!--        <a class="dropdown-item" href="#">Water Conservation</a> -->
+
+<!-- <a class="dropdown-item" href="#">Maintenance</a> -->
+
+<!--        </div>-->
+<!--    </div>-->
+
+<!--</li>-->
+
+
+<li>
+
+    <div class="dropdown">
+        <button class="btn custom_dropdown " type="button" id="dropdownMenuButton"
+            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            Student Life
+        </button>
+        <div class="dropdown-menu custome-dropdown-menu" aria-labelledby="dropdownMenuButton">
+            <a class="dropdown-item" href="/sports/">Sports</a>
+            <a class="dropdown-item" href="/nss/">Nss</a>
+            <a class="dropdown-item" href="/hostel/boys_hostel/">Boys Hostel</a>
+            <a class="dropdown-item" href="/hostel/girls_hostel/">Girls Hostel</a>
+            <a class="dropdown-item" href="/placement/">Placements</a>
+            <a class="dropdown-item" href="/sgrc/">Grievance Redressal </a>
+            <a class="dropdown-item" href="/anti_ragging/">Anti-Ragging Cell</a>
+            <a class="dropdown-item" href="/eoc/">Equal Opportunity Cell</a>
+
+            <!-- <a class="dropdown-item" href="#">SEDG</a>
+            <a class="dropdown-item" href="#"> Specially-Abled Support </a> -->
+
+            <!-- <a class="dropdown-item" href="/sports_facilites/">Sports Facilities</a> -->
+            <a class="dropdown-item" href="/medical_facility/">Health & Medical Facilities</a>
+            <!-- <a class="dropdown-item" href="/"> Facility</a> -->
+            <!-- <a class="dropdown-item" href="#">Canteen</a> -->
+            <!-- <a class="dropdown-item" href="#">Hostel</a> -->
+            <a class="dropdown-item" href="/transport/">Transport Facilities</a>
+            <a class="dropdown-item" href="/sedg/">SEDG</a>
+
+        </div>
+    </div>
+
+</li>
+
+<li>
+    <a href="/alumni/" class="btn custom_dropdown dropdown text-decoration-none">
+        Alumni
+    </a>
+</li>
+
+<li>
+    <a href="/gallery/" class="btn custom_dropdown dropdown text-decoration-none">
+        Gallery
+    </a>
+</li>
+
+<li>
+    <a href="/contact/" class="btn custom_dropdown dropdown text-decoration-none">
+        contacts
+    </a>
+</li>
+<li>
+    <div class="dropdown">
+        <button class="btn custom_dropdown " type="button" id="dropdownMenuButton"
+            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            More
+        </button>
+        <div class="dropdown-menu custome-dropdown-menu naac_dropdown dropdown-menu-right" aria-labelledby="dropdownMenuButton">
+            <a href="https://nscet.org/waves25/" class="dropdown-item">Waves'25</a>
+              <a href="/clubs_and_chapters/" class="dropdown-item">Clubs & Chapters</a>
+            <a href="/NIRF/" class="dropdown-item">NIRF</a>
+            <a href="/rti" class="dropdown-item">RTI</a>
+            <a href="/naac/ssr/index.php" class="dropdown-item">SSR </a>
+            <a class="dropdown-item" href="/ICRTT2026/">ICRTT 26</a>
+            <a class="dropdown-item" href="/ICEECE2026/">ICEECE26</a>
+            <a class="dropdown-item" href="/ampse25">AMPSE25 </a>
+            <a class="dropdown-item" href="/icams2k25/">ICAMS 2K25</a>
+             <a class="dropdown-item" href="https://nscet.org/iqarena/">IQARENA</a>
+        </div>
+    </div>
+</li>
+
+
+
+
+<style>
+    #searchBox {
+        width: 100%;
+        padding: 5px 8px;
+        font-size: 16px;
+        border: 2px solid #004085;
+        border-radius: 8px;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', sans-serif;
+        outline: none;
+
+    }
+
+    #search-main_box {
+        position: absolute;
+        z-index: 3;
+        right: 14%;
+        bottom: 0%;
+
+    }
+
+    #searchBox:focus {
+        border-color: #0069d9;
+        box-shadow: 0 0 5px rgba(0, 105, 217, 0.5);
+    }
+
+    #results {
+        display: block !important;
+        position: absolute;
+        top: 110%;
+        left: 0;
+        right: 0;
+        background: white;
+        border-radius: 0 0 8px 8px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        max-height: 250px;
+        overflow-y: auto;
+        z-index: 1000;
+        margin: 0;
+        padding: 0;
+        list-style-type: none;
+    }
+
+    #results li {
+        display: block;
+        text-align: left;
+        padding: 12px 15px;
+        border-bottom: 1px solid #f1f1f1;
+        font-size: 15px;
+        font-family: 'Segoe UI', sans-serif;
+        transition: background-color 0.2s ease;
+        cursor: pointer;
+    }
+
+    #results li:last-child {
+        border-bottom: none;
+    }
+
+    title {
+        text-transform: uppercase;
+    }
+
+    #results li:hover {
+        background-color: #f8f9fa;
+    }
+
+    #results a {
+        text-decoration: none;
+        color: #212529;
+        display: block;
+    }
+
+    #results a:hover {
+        color: #0056b3;
+    }
+    
+    .dropdown-menu .dropdown-submenu {
+        position: relative;
+    }
+    .dropdown-menu .dropdown-submenu .dropdown-menu {
+        top: 0;
+        left: 100%;
+        margin-left: 0.1rem;
+        display: none;
+    }
+    
+    .dropdown-menu .dropdown-submenu .dropdown-menu.show {
+        display: block;
+    }
+</style>
+
+<!-- Load query and Bootstrap js --->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<script>
+    // Guard against duplicate execution when navlinks.php is included multiple times
+    if (typeof window.searchInitialized === 'undefined') {
+        window.searchInitialized = true;
+        let pages = [];
+        async function initSearch() {
+            const res = await fetch('/search.json');
+            pages = await res.json();
+            document.getElementById('searchBox').addEventListener('input', e => {
+                const q = e.target.value.trim().toLowerCase();
+                const results = q ?
+                    pages.filter(p =>
+                        p.title.toLowerCase().includes(q) // ||p.content.toLowerCase().includes(q)
+                    ) : [];
+                document.getElementById('results').innerHTML = results.slice(0, 10)
+                    .map(p => `<li><a href="${p.url}">${p.title}</a></li>`)
+                    .join('') || '<li>No results found</li>';
+            });
+        }
+        window.onload = initSearch;
+    }
+    
+    // Faculty submenu toggle - using mouseenter/mouseleave for hover effect
+    $(document).ready(function() {
+        // Close submenus when clicking outside
+        $(document).on('click', function(e) {
+            if (!$(e.target).closest('.dropdown-submenu').length) {
+                $('.dropdown-submenu .dropdown-menu').removeClass('show');
+            }
+        });
+        
+        // Show submenu on hover
+        $('.dropdown-submenu').hover(
+            function() {
+                $(this).find('.dropdown-menu').first().addClass('show');
+            },
+            function() {
+                $(this).find('.dropdown-menu').first().removeClass('show');
+            }
+        );
+        
+        // Stop propagation on submenu clicks to prevent main dropdown from closing
+        $('.dropdown-submenu .dropdown-menu').on('click', function(e) {
+            e.stopPropagation();
+        });
+    });
+
+</script>
+
+<!-- <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet"> -->
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7JPNWT20HS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-7JPNWT20HS');
+</script>                <!-- information corner -->
+                <div class="mobile_alerts_section" style="display: flex; flex-direction: column; gap: 10px;">
+                    <a href="https://forms.gle/ZQYs4KRbVJfyGV25A" target="_blank" class="btn btn-danger btn-blink" style="width: 100%;">
+                        If any grievance, click this.
+                    </a>
+                    <button class="btn custom_dropdown" type="button" id="dropdownMenuButton" data-toggle="dropdown"
+                        aria-haspopup="true" aria-expanded="false">
+                        Information Corner
+                    </button>
+                    <div class="dropdown-menu custome-dropdown-menu" aria-labelledby="dropdownMenuButton">
+                        <a class="dropdown-item" href="./Information_corner/#Circular">Circular and Notices</a>
+                        <a class="dropdown-item" href="./Information_corner/#Announcements">Announcements</a>
+                        <a class="dropdown-item" href="./Information_corner/#Newsletters">Newsletters</a>
+                        <a class="dropdown-item" href="./Information_corner/#News & Recent events">News & Recent events</a>
+                        <a class="dropdown-item" href="./Information_corner/#Job Openings">Reservation Roster</a>
+                        <a class="dropdown-item" href="./Information_corner/#Reservation Roster">Job Openings</a>
+                    </div>
+                </div>
+                <div class="Code_college">
+                    <button class="btn custom_dropdown" type="button" id="dropdownMenuButton" data-toggle="dropdown"
+                        aria-haspopup="true" aria-expanded="false">
+
+                        <strong>Counselling code</strong> : 5865
+
+                    </button>
+                </div>
+
+                <!-- social -->
+                <div class="mobile_social_media ">
+                    <div class="mobile_top_social">
+                        <div>
+                            <a href="./contact/" class="fixed-twitter" target="_blank"><i class="fa-solid fa-address-book"></i></a>
+                        </div>
+                        <div>
+                            <a href="https://www.linkedin.com/company/nscet/" class="fixed-linkedin" target="_blank"><i class="fa fa-linkedin"></i></a>
+                        </div>
+                        <div>
+                            <a href="https://www.youtube.com/@NSCETeConnect" class="fixed-instagrem" target="_blank"><i class="fa fa-youtube"></i></a>
+                        </div>
+                        <div>
+                            <a href="https://www.instagram.com/nscettmhnu/" class="fixed-twitter" target="_blank"><i class="fa fa-instagram"></i> </a>
+                        </div>
+                    </div>
+                </div>
+
+
+            </ul>
+
+
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const nav_switch = document.querySelector(".nav_switch")
+        const navigations_lists = document.querySelector(".navigations_lists")
+        nav_switch.addEventListener('click', () => {
+            navigations_lists.classList.toggle('active')
+
+        })
+    })
+</script>
+  <section class="hero-section" style="background: url('../assets/img/main/college_intro.png') no-repeat center/cover;">
+    <h1 class="name">Admissions</h1>
+    <p>Start your journey toward excellence today.</p>
+
+  </section>
+
+  <!-- main-body -->
+  <div class="main_body_section">
+    <div class="sidebar_navigate">
+      <ul>
+        <li><a class="sidemenu_item" href="https://nscet.org/admission/#overview" onclick="showSection('overview')">Admission details</a></li>
+        <li><a class="sidemenu_item" href="https://nscet.org/admission/#prospectus" onclick="showSection('prospectus')">Prospectus</a></li>
+        <li><a class="sidemenu_item" href="https://nscet.org/admission/#process" onclick="showSection('process')">Admission process</a></li>
+        <li><a class="sidemenu_item" href="https://nscet.org/admission/#form" onclick="showSection('form')">Enquiry Form</a></li>
+             <li><a class="sidemenu_item" href="https://nscet.org/admission/refund_policy.php" onclick="showSection('form')">Refund Policy</a></li>
+        <!-- <li><a class="sidemenu_item" href="#">Fee Refund Policy</a></li> -->
+      </ul>
+    </div>
+    <div class="main_contents">
+      <div id="overview" class="content-section">
+        <div class="about_content mb-4 ">
+          <h1 class="main_head_text text-decoration-underline mb-3">
+            Admission Overview
+          </h1>
+          <p class="text-justify lh-sm">
+            Our admission process ensures a seamless experience for aspiring students. Eligibility criteria include academic performance, entrance exam scores, and relevant qualifications. We offer undergraduate and postgraduate programs with affordable tuition fees. Additional facilities like hostels, labs, and libraries enhance the learning environment. Apply today to embark on a rewarding educational journey!
+          </p>
+        </div>
+        <div class="eligibility_container mt-1 mb-3" id="">
+          <h1 class="main_head_text">Eligibility for Admission</h1>
+          <section class="eligibility mt-3">
+            <h2>Undergraduate (UG) Eligibility</h2>
+            <ul>
+              <li>Completion of 10+2 with a minimum of 60% in Physics, Chemistry, and Mathematics.</li>
+              <li>Valid scores from recognized engineering entrance exams (such as JEE or state-level exams).</li>
+              <li>Strong communication and analytical skills are preferred.</li>
+            </ul>
+          </section>
+          <section class="eligibility">
+            <h2>Postgraduate (PG) Eligibility</h2>
+            <ul>
+              <li>Completion of a BE/BTech degree with a minimum of 55% aggregate or equivalent CGPA.</li>
+              <li>Valid GATE score or equivalent for admissions through government or state-level counseling.</li>
+              <li>Strong background in the chosen field of specialization.</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+      <!-- prospectus -->
+      <div id="prospectus" class="content-section">
+        <div class="prospectus">
+          <h1 class="main_head_text text-decoration-underline mb-3">Prospectus – Fee Structure </h1>
+
+          <section class="fee-structure">
+            <h2>Undergraduate Programs (B.E./B.Tech) – ₹50,000 per year</h2>
+            <ul>
+             <li><a href="/department/?dept=cse">Computer Science & Engineering (CSE)</a></li>
+  <li><a href="/department/?dept=civil">Civil Engineering</a></li>
+  <li><a href="/department/?dept=ece">Electronics & Communication Engineering (ECE)</a></li>
+  <li><a href="/department/?dept=eee">Electrical and Electronics Engineering (EEE)</a></li>
+  <li><a href="/department/?dept=mech">Mechanical Engineering</a></li>
+  <li><a href="/department/?dept=ai-and-ds">Artificial Intelligence & Data Science (AI & DS)</a></li>
+  <li><a href="/department/?dept=it">Information Technology (IT)</a></li>
+  <li><a href="/department/?dept=s-and-h">Science and Humanities</a></li>
+
+            </ul>
+          </section>
+
+          <section class="fee-structure">
+            <h2>Postgraduate Programs (M.E./M.Tech) – ₹50,000 per year</h2>
+            <ul>
+             <li><a href="/department/?dept=se">Structural Engineering</a></li>
+  <li><a href="/department/?dept=mfe">Manufacturing Engineering</a></li>
+            </ul>
+          </section>
+          
+             <section class="fee-structure">
+            <h2>Ph.D.</h2>
+            <ul>
+            <li>Mechanical Engineering</li>
+            </ul>
+          </section>
+
+          <section class="additional-info">
+            <h2>Additional Information</h2>
+            <ul>
+              <li><strong>Hostel & Accommodation Fees:</strong> ₹30,000 – ₹50,000 per year (varies based on room type and facilities).</li>
+              <li><strong>Exam Fees:</strong> ₹5,000 per semester (subject to change).</li>
+              <li><strong>Library & Lab Fees:</strong> Included in the tuition fee, but additional charges may apply for specialized courses.</li>
+            </ul>
+          </section>
+        </div>
+        
+        <div class='prospectus_pdf margin-top:20px'>
+           <iframe src='./Prospectus.pdf' width='1000' height='678'>
+  <p>Your browser does not support viewing PDF files. <a href="./Prospectus.pdf" target="_blank">Download PDF</a>.</p>
+</iframe>
+        </div>
+      </div>
+
+      <div id="form" class="content-section">
+      <section id="enquiry-form" class="" >
+    <h2 class="main_head_text text-decoration-underline mb-4">Enquiry Form for Academic 2026-27</h2>
+    <p class="mb-5">If you have any questions or need further assistance, please fill out the form below, and our admissions team will get in touch with you.</p>
+
+    <div id="admission-form mt-3 ">
+        <form action="./form.php" method="post" class="admission-form">
+            
+            <div class="form-group">
+                <label for="Name">Name *</label>
+                <input type="text" id="Name" name="Name" required placeholder="Enter Your Name">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required placeholder="Enter Your Email">
+            </div>
+
+            <div class="form-group">
+                <label for="mobile">Mobile Number *</label>
+                <input type="tel" id="mobile" name="mobile" pattern="[0-9]{10}" required placeholder="Enter 10-digit Mobile Number">
+            </div>
+
+            <div class="form-group">
+                <label for="city">City *</label>
+                <input type="text" id="city" name="city" required placeholder="Enter Your City">
+            </div>
+
+            <div class="form-group">
+                <label for="school">School *</label>
+                <input type="text" id="school" name="school" required placeholder="Enter Your School Name">
+            </div>
+
+            <div class="form-group">
+                <label for="major">Which Major are you interested in? *</label>
+                <select id="major" name="major" required>
+                    <option value="">Select Major</option>
+                    <option value="cse">Computer Science & Engineering</option>
+                    <option value="civil">Civil Engineering</option>
+                    <option value="ece">Electronics & Communication Engineering</option>
+                    <option value="eee">Electrical and Electronics Engineering</option>
+                    <option value="mech">Mechanical Engineering</option>
+                    <option value="ai-and-ds">Artificial Intelligence & Data Science</option>
+                    <option value="it">Information Technology</option>
+                    <option value="s-and-h">Science and Humanities</option>
+                    <option value="se">Structural Engineering</option>
+                    <option value="mfe">Manufacturing Engineering</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="tenthScore">10th Score *</label>
+                <input type="text" id="tenthScore" name="tenthScore" required placeholder="Enter Your 10th Score">
+            </div>
+
+            <div class="form-group">
+                <label for="twelthScore">12th Score *</label>
+                <input type="text" id="twelthScore" name="twelthScore" required placeholder="Enter Your 12th Score">
+            </div>
+
+            <div class="form-group">
+                <label for="hearAbout">Where did you hear about NSCET? *</label>
+                <input type="text" id="hearAbout" name="hearAbout" required placeholder="e.g., Social Media, Friend, Website">
+            </div>
+
+            <button type="submit" class="submit-btn">Submit</button>
+        </form>
+    </div>
+</section>
+      </div>
+
+      <div id="process" class="content-section">
+      <section class="admission-container">
+        <h2 class="main_head_text">Admission Process</h2>
+        
+        <!-- Government Quota Admission -->
+        <div class="admission-box mt-3">
+            <h3>Government Quota Admission (Through Counseling)</h3>
+            <p>The Government Quota admissions are conducted through a centralized counseling process based on merit and entrance exam scores.</p>
+            
+            <ol>
+                <li><strong>Eligibility Criteria:</strong> Meet the academic qualifications set by the government.</li>
+                <li><strong>Apply Through Government Portal:</strong> Register and submit documents online.</li>
+                <li><strong>Merit-Based Seat Allotment:</strong> Seats are allotted based on rankings.</li>
+                <li><strong>Counseling & Document Verification:</strong> Attend counseling and submit original documents.</li>
+                <li><strong>Fee Payment & Admission Confirmation:</strong> Pay government-approved fees and complete enrollment.</li>
+            </ol>
+        </div>
+
+        <!-- Management Quota Admission -->
+        <div class="admission-box">
+            <h3>Management Quota Admission (Direct Admission)</h3>
+            <p>Management Quota admissions allow students to apply directly to the institution without participating in government counseling.</p>
+            
+            <ol>
+                <li><strong>Eligibility Criteria:</strong> Meet the institution’s minimum academic requirements.</li>
+                <li><strong>Direct Application to the College:</strong> Submit an application form with academic documents.</li>
+                <li><strong>Screening & Interview (If Required):</strong> Some courses may have an interview or assessment.</li>
+                <li><strong>Seat Confirmation & Fee Payment:</strong> Pay the management quota tuition fees.</li>
+                <li><strong>Document Submission & Enrollment:</strong> Submit original documents for verification and receive an admission letter.</li>
+            </ol>
+        </div>
+    </section>
+
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer_main" >
+    <footer class="main_footer">
+        <div class="footer_sec_1 footer_section">
+            <p>
+                NSCET is a vibrant institution located in Theni, known for its commitment to academic excellence, diverse student body, and a thriving campus culture. With state-of-the-art facilities and a dedicated faculty, it provides a conducive environment for holistic learning and personal growth.
+            </p>
+            <div class="footer-social">
+                <div>
+                    <a href="https://www.linkedin.com/company/nscet/" class="fixed-linkedin" target="_blank"><i class="fa fa-linkedin"></i></a>
+                </div>
+                <div>
+                    <a href="https://www.youtube.com/@NSCETeConnect" class="fixed-instagrem" target="_blank"><i class="fa fa-youtube"></i></a>
+                </div>
+                <div>
+                    <a href="#" class="fixed-twitter" target="_blank"><i class="fa fa-instagram"></i> </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer_sec_2 footer_section ml-5">
+            <h2>
+                USEFUL LINK
+            </h2>
+            <div class="usefull_links_list">
+                <ul>
+                    <li><a href="./">Home</a></li>
+                    <li><a href="./about/">About Us</a></li>
+                    <li><a href="./Information_corner/">Events</a></li>
+
+                </ul>
+                <ul>
+                    <li><a href="./act_and_statutes/">Policy</a></li>
+                    <li><a href="/helpdesk/">Helpdesk</a></li>
+                    <li><a href="./gallery/">Gallery</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer_sec_3 footer_section">
+            <h2>
+                DISCLOSURE
+            </h2>
+            <ul>
+                <li><a href="/aff_accr/files/NSCET - Mandatory Disclosure-2026-27.pdf">Mandatory Disclosure</a></li>
+                
+                <li><a href="/aff_accr/files/aicte.PDF">AICTE Approval </a></li>
+                <li><a href="/aff_accr/files/AU 2024-25.pdf">AU Affiliation</a></li>
+                <li><a href="/NIRF/">NIRF 2024</a></li>
+                <li><a href="/files/Campus Security Audit - 11-2025.pdf">Campus Security Audit Report</a></li>
+                 <li><a href="/files/FEE_REFUND_POLICY.pdf">Fee Refund Policy</a></li>
+                 <li><a href="https://nscet.org/rti/">RTI</a></li>
+            </ul>
+
+        </div>
+        <div class="footer_sec_4 footer_section">
+            <h2>
+                Contact
+            </h2>
+            <div class="contact-section">
+                <ul>
+                    <li>
+                        <p>
+                            <i class="fa fa-map-marker"></i> NSCET, PostboxNo:60, Annanji(P.O), Vadapudupatti, Theni-625531
+                        </p>
+                    </li>
+                    <li>
+                        <p><i class="fa fa-phone"></i> 04546-263900, 901, 902 </p>
+                    </li>
+                    <li>
+                        <p class="footer_email_id">
+                            <i class="fa fa-envelope"></i>
+                            <a href="#" class="__cf_email__" style="color: #f6783a;"
+                                data-cfemail="335a5d555c5756564150415652475a455673545e525a5f1d505c5e">principal@nscet.org</a>
+                        </p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+    </footer>
+    <div class="copy_right_section">
+<p>
+Copyright © 2025 All rights reserved. Design and Developed By <a href='/ispin'style="color: #f6783a;">Innovative Software Product Industry of NSCET ❤</a>
+
+</p>        </div>
+</div>  <!-- custom js -->
+  <script src="../assets/js/resources/script.js"></script>
+  <script>
+    function showSection(sectionId) {
+      document.querySelectorAll('.content-section').forEach(section => {
+        section.style.display = 'none';
+      });
+      document.getElementById(sectionId).style.display = 'block';
+    }
+  </script>
+</body>
+
+</html>

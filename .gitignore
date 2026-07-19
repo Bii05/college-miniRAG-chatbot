@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Environment / secrets
+.env
+!*.env.example
+
+# Vector store (generated via scripts/build_index.py)
+data/vectorstore/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
